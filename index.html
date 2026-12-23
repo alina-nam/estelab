@@ -1,39 +1,125 @@
 <!doctype html>
-<html lang="ru"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Кожа после RF-лифтинга · Дизайн презентации для Эстелаб</title>
-<meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#f6f2fd">
-<meta name="description" content="Независимый проект Алины. Интерактивная презентация по исследованию Cicabio с трёхмерной моделью лица.">
-<link rel="stylesheet" href="style.css">
-<script defer src="three.js"></script><script defer src="mesh.js"></script><script defer src="hero.js"></script><script defer src="page.js"></script></head>
-<body>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Алина Нам — дизайнер презентаций и моушн-графики</title>
+<meta name="description" content="Анимация в Keynote, интерактивная 3D-модель, ролики и презентации для конференций. Избранные работы Алины Нам.">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Алина Нам — дизайнер презентаций и моушн-графики">
+<meta property="og:description" content="Интерактивная презентация, анимация в Keynote, 3D и AI-видео.">
+<meta property="og:image" content="https://alina-nam.github.io/estelab/media/cover.jpg">
+<meta property="og:image:alt" content="Алина Нам. Дизайнер презентаций и моушн-графики">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#f9f8f4">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="portfolio.css">
+<script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3.8q0-2 1.8-.9L21 11q1.6 1 0 2L7.8 21.1Q6 22 6 20z" fill="currentColor"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+</svg>
+<header class="wrap">
+<a href="#top" class="mark" aria-label="Алина Нам, в начало"><img src="mark.svg" width="53" height="36" alt=""></a>
+<nav aria-label="Разделы"><a href="#projects">Проекты</a><a href="#experience">Опыт</a><a href="#contact">Контакты</a></nav>
+<a class="tg" href="https://t.me/alinanamie" target="_blank" rel="noopener">Telegram <svg><use href="#arrow"/></svg></a>
+</header>
+<main>
+<section class="hero wrap" aria-labelledby="name">
 <div class="intro">
-<header class="wrap"><img class="brand" src="logo.png" alt="Эстелаб Исследования"><nav><a href="#about">О проекте</a><a href="#demo">Видео</a><a href="talk.html">Презентация</a></nav></header>
-<main class="wrap">
-<div class="copy">
-<p class="type">Интерактивная презентация</p>
-<h1>Кожа после<br><em>RF-лифтинга</em></h1>
-<p class="deck">Как менялась кожа в первые 15 минут и&nbsp;за&nbsp;две недели после процедуры? Три клинических случая из исследования Cicabio.</p>
-<div class="actions"><a href="talk.html" class="cta">Открыть презентацию</a><a class="play" href="#demo"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="none" stroke="currentColor"/><path d="M15 12 24 18 15 24Z" fill="currentColor"/></svg>Демо · 0:18</a></div>
+<h1 id="name">Алина <em>Нам</em><svg class="star" viewBox="0 0 13 13" aria-hidden="true"><path fill="currentColor" d="M6 0h1v3h1V2h1V1h1v2H9v1H8v1h2V4h3v1h-2v1h-1v1h1v1h2v1h-3V8H8v1h1v1h1v2H9v-1H8v-1H7v3H6v-3H5v1H4v1H3v-2h1V9h1V8H3v1H0V8h2V7h1V6H2V5H0V4h3v1h2V4H4V3H3V1h1v1h1v1h1z"/></svg></h1>
+<p>Дизайнер презентаций<br>и&nbsp;моушн-графики</p>
+<a class="action" href="#projects">Смотреть проекты <svg><use href="#arrow"/></svg></a>
 </div>
-<div class="art">
-<div class="stage">
-<div class="orb"></div>
-<canvas id="face" width="1040" height="1040" tabindex="0" role="slider" aria-label="Поворот модели лица" aria-valuemin="-32" aria-valuemax="32" aria-valuenow="-24"></canvas>
-<img id="fallback" hidden src="s4.webp" alt="Рельеф лица с сеткой">
+<div class="portrait" aria-label="Алина Нам" role="img">
+<div class="picture">
+<img src="media/alina.jpg" alt="" width="898" height="898" fetchpriority="high">
+<div class="print"><img src="media/alina.jpg" width="898" height="898" alt=""></div>
 </div>
-<div class="modes" aria-label="Вид модели"><button aria-pressed="true">Рельеф</button><button aria-pressed="false">Сетка</button><button aria-pressed="false">Текстура</button></div>
-<div class="hint"><svg width="26" height="18" viewBox="0 0 26 18" fill="none" stroke="currentColor" aria-hidden="true"><ellipse cx="13" cy="9" rx="12" ry="5"/><path d="M13 0V18" stroke-dasharray="2 2"/></svg><span>Потяните, чтобы повернуть</span><output>−24°</output></div>
+<i class="beam"></i><i class="reg"></i><i class="scale"></i>
 </div>
-</main></div>
-<section id="about" class="wrap section">
-<div><p class="type">О проекте</p><h2>Пять снимков<br>в одном ракурсе</h2></div>
-<div class="narrative"><p>Для каждого из трёх случаев я совместила пять фотографий на одной 3D-модели. Во время доклада можно зафиксировать поворот и сменить снимок без скачка между кадрами.</p>
-<p>Глубина лица восстановлена приблизительно по фотографиям анфас. Для оценки состояния кожи в презентации есть исходные снимки и данные врачей.</p>
-<a class="line" href="talk.html#4">Перейти к сравнению снимков</a></div>
 </section>
-<section class="wrap show" id="demo"><h2>Как работает презентация</h2>
-<video aria-label="Демонстрация вращения и смены снимков" controls playsinline muted preload="none" poster="s1.webp" src="demo.mp4"></video>
+<section class="wrap block" id="projects">
+<div class="heading"><h2>Избранные проекты<sup>04</sup></h2><span class="index" aria-hidden="true"></span></div>
+<div class="work">
+<article id="cicabio">
+<a class="frame study" href="talk.html" aria-label="Открыть интерактивную презентацию о коже после RF-лифтинга">
+<div class="paper"><img src="s1.webp" alt="Титульный слайд с реконструкцией лица"></div>
+<span class="icon"><svg><use href="#arrow"/></svg></span>
+</a>
+<div class="meta">Интерактивная презентация <span>8 слайдов</span></div>
+<h3>Кожа после RF-лифтинга</h3>
+<p>На четвёртом слайде можно вращать 3D-модель лица и&nbsp;сравнивать снимки в&nbsp;одном ракурсе.</p>
+<div class="links"><a href="talk.html">Открыть показ</a><a href="talk.html#4">3D-модель</a><a href="demo.mp4" data-video>Демо</a><a href="slides/Cicabio.pdf" target="_blank" rel="noopener">PDF</a></div>
+</article>
+<article id="selum">
+<a class="frame film" href="media/selum.mp4" data-video aria-label="Смотреть ролик SÉLUM P1 со звуком">
+<img src="media/selum.jpg" width="1280" height="720" alt="Световая сетка сканера на лице модели">
+<span class="icon"><svg><use href="#play"/></svg></span>
+</a>
+<div class="meta">AI-видео · Seedance <span>00:30</span></div>
+<h3>SÉLUM P1</h3>
+<p>Рекламный концепт для вымышленного сканера кожи. Сценарий, раскадровка, генерация и&nbsp;монтаж.</p>
+<div class="links"><a href="media/selum.mp4" data-video>Смотреть ролик</a></div>
+</article>
+<article id="rosacea">
+<a class="frame deck" href="media/keynote.mp4" data-video aria-label="Смотреть запись показа презентации в Keynote">
+<img class="d1" src="media/key4.jpg" loading="lazy" alt="Титульный слайд презентации о розацеа">
+<img class="d2" src="media/key68.jpg" loading="lazy" alt="Столбчатая диаграмма с результатами исследования">
+<span class="icon"><svg><use href="#play"/></svg></span>
+</a>
+<div class="meta">Анимация в презентации · 9 слайдов <span>01:15</span></div>
+<h3>Розацеа</h3>
+<p>Четыре анимированные сцены внутри доклада. Снимки УЗИ, редактируемые диаграммы и&nbsp;таблица.</p>
+<div class="links"><a href="media/keynote.mp4" data-video>Смотреть показ</a><a href="slides/Rosacea.key" download>Keynote</a><a href="slides/Rosacea.pptx" download>PowerPoint</a><a href="slides/Rosacea.pdf" target="_blank" rel="noopener">PDF</a></div>
+</article>
+<article id="reels">
+<a class="frame reel" href="media/rosacea.mp4" data-video data-tall aria-label="Смотреть вертикальный ролик о сосудах кожи">
+<img src="media/reel10.jpg" alt="" loading="lazy">
+<img src="media/reel2.jpg" alt="3D-модель капилляров дермы в вертикальном ролике" loading="lazy">
+<img src="media/reel21.jpg" alt="" loading="lazy">
+<span class="icon"><svg><use href="#play"/></svg></span>
+</a>
+<div class="meta">Reels · Blender и After Effects <span>00:28</span></div>
+<h3>Как исследуют сосуды кожи</h3>
+<p>Адаптация доклада для соцсетей. Анимация капилляров в&nbsp;3D переходит в&nbsp;разбор УЗИ.</p>
+<div class="links"><a href="media/rosacea.mp4" data-video data-tall>Смотреть ролик</a></div>
+</article>
+</div>
+<p class="credit">Медицинские презентации и Reels — самостоятельные концепты по материалам «Эстелаб».</p>
 </section>
-<footer class="wrap"><p>Алина · Дизайн презентации, анимация и 3D</p><p>Независимый проект по материалам «Эстелаб Исследования»</p></footer>
+<section class="wrap block" id="experience">
+<div class="heading"><h2>Опыт</h2><span class="index" aria-hidden="true"></span></div>
+<div class="examples">
+<article id="etagi">
+<a href="media/etagi.png" data-image class="frame" aria-label="Увеличить подборку слайдов для Этажей"><img src="media/etagi.png" loading="lazy" alt="Подборка слайдов годовой презентации «Этажей»"><span class="icon"><svg><use href="#cross"/></svg></span></a>
+<h3>111 слайдов за 2,5 недели</h3><p>Подготовила презентации для «Этажей» и&nbsp;банков-партнёров.</p>
+</article>
+<article id="forum">
+<a href="media/forum.webp" data-image class="frame" aria-label="Увеличить фото с форума"><img src="media/forum.webp" loading="lazy" alt="Спикер на сцене форума «Движение» на фоне презентации"><span class="icon"><svg><use href="#cross"/></svg></span></a>
+<h3>Форум «Движение»</h3><p>Оформила выступление для большого экрана с&nbsp;учётом масштаба сцены.</p>
+</article>
+<article id="data">
+<a href="media/data.jpg" data-image class="frame" aria-label="Рассмотреть слайд с инфографикой"><img src="media/data.jpg" loading="lazy" alt="Пример вёрстки слайда с диаграммами и портретом аудитории"><span class="icon"><svg><use href="#cross"/></svg></span></a>
+<h3>Аналитика на одном слайде</h3><p>Собрала объём рынка, доли игроков и&nbsp;портрет аудитории в&nbsp;одну инфографику.</p>
+</article>
+</div>
+</section>
+</main>
+<footer class="wrap block" id="contact">
+<div class="heading"><h2>Контакты</h2><a href="#top" class="up">Наверх <svg><use href="#arrow"/></svg></a></div>
+<div class="details"><div>Алина <em>Нам</em></div><div class="address">
+<a href="https://t.me/alinanamie" target="_blank" rel="noopener">@alinanamie <svg><use href="#arrow"/></svg></a>
+<a href="tel:+79269214000">+7 (926) 921-40-00</a></div></div>
+</footer>
+<dialog aria-labelledby="viewer-title">
+<div class="bar"><span id="viewer-title"></span><button type="button" class="zoom" hidden>Увеличить</button><button type="button" class="close" aria-label="Закрыть" autofocus><svg><use href="#cross"/></svg></button></div>
+<div class="stage"></div>
+</dialog>
 </body></html>
