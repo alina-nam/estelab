@@ -27,8 +27,12 @@ nav{display:flex;align-items:center;gap:15px;position:absolute;right:22px;bottom
  body nav.quiet:not(:hover):not(:focus-within){opacity:1}
 }
 @media (max-width:420px) and (orientation:portrait){nav{gap:7px;padding:8px}#home,#back,#next,#jump{font-size:14px}#jump{padding-left:6px}#count{min-width:30px}}
+nav:has(#count:empty){visibility:hidden}#logo,.slide-logo{filter:brightness(1.14);mix-blend-mode:multiply}
+.brand-box{position:absolute;top:11px;left:36px;width:300px;height:60px;background:white;pointer-events:none}
+.slide-logo{position:absolute;top:6px;left:6px;width:287px}
+body.study .brand-box{display:none}
 </style>
-<main><img id="flat"><div id="panel" hidden><img id="logo" src="logo.png" alt="Эстелаб Исследования">
+<main><img id="flat"><div class="brand-box" aria-hidden="true"><img class="slide-logo" src="logo.png" alt=""></div><div id="panel" hidden><img id="logo" src="logo.png" alt="Эстелаб Исследования">
 <h1>Рельеф лица</h1><p class="help">Потяните за модель, чтобы повернуть её.<br>Выберите снимок, сохранив ракурс.</p>
 <h3>Клинический случай</h3><div id="cases" class="group"></div><h3>Время съёмки</h3><div id="when" class="group"></div>
 <h3>Режим просмотра</h3><div id="modes" class="group"></div>

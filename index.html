@@ -18,6 +18,29 @@
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="portfolio.css">
 <script src="portfolio.js" defer></script>
+<style>
+/* Lift the tinted paper only within the logo box. */
+.paper .brand,.strip:after,.stage:after{
+ position:absolute;pointer-events:none;display:block;
+ -webkit-backdrop-filter:brightness(1.14);backdrop-filter:brightness(1.14);
+}
+.paper .brand,.stage:has(video[src$="/demo.mp4"]):after{content:"";left:2.9%;top:1.75%;width:23.6%;height:7.8%}
+.strip{position:relative;display:block;flex:none;width:26%;box-shadow:1px 10px 22px #29194733;transition:transform .65s cubic-bezier(.16,.84,.25,1)}
+.strip:after,.stage:has(video[src$="/rosacea.mp4"]):after{content:"";left:5.7%;top:6.5%;width:52%;height:5.8%}
+.reel .strip img{width:100%;transform:none;box-shadow:none}
+.strip:first-child{transform:translateY(-13%)}
+.strip:last-of-type{transform:translateY(14%)}
+@media(hover:hover){.reel:hover .strip{transform:none}}
+.stage:has(video){position:relative;margin-inline:auto;width:min(100%,144dvh)}
+.tall .stage:has(video){width:min(100%,45.55dvh)}
+@media(max-height:500px){.tall .stage:has(video){width:min(100%,calc((100dvh - 65px)*.5625))}}
+</style><style>
+.education{margin-top:clamp(38px,4vw,70px);border-top:1px solid var(--fine);padding-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);align-items:baseline}
+.education h3,.education strong{font-size:clamp(21px,1.84vw,30px);letter-spacing:-.05em;font-weight:530}
+.education p{grid-column:2/4;font-size:clamp(16px,1.25vw,19px);color:var(--grey);text-wrap:balance}
+.education strong{color:var(--ink)}.education span{color:var(--blue);margin-left:1em;font-size:.95em}
+@media(max-width:730px){.education{display:block;padding-top:22px}.education h3{margin-bottom:16px;font-size:24px}.education strong{font-size:19px}}
+</style>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -50,23 +73,23 @@
 <div class="work">
 <article id="cicabio">
 <a class="frame study" href="talk.html" aria-label="Открыть интерактивную презентацию о коже после RF-лифтинга">
-<div class="paper"><img src="s1.webp" alt="Титульный слайд с реконструкцией лица"></div>
+<div class="paper"><img src="s1.webp" alt="Титульный слайд с реконструкцией лица"><i class="brand"></i></div>
 <span class="icon"><svg><use href="#arrow"/></svg></span>
 </a>
 <div class="meta">Интерактивная презентация <span>8 слайдов</span></div>
 <h3>Кожа после RF-лифтинга</h3>
 <p>На четвёртом слайде можно вращать 3D-модель лица и&nbsp;сравнивать снимки в&nbsp;одном ракурсе.</p>
-<div class="links"><a href="talk.html">Открыть показ</a><a href="talk.html#4">3D-модель</a><a href="demo.mp4" data-video>Демо</a><a href="slides/Cicabio.pdf" target="_blank" rel="noopener">PDF</a></div>
+<div class="links"><a href="talk.html">Открыть показ</a><a href="talk.html#4">3D-модель</a><a href="demo.mp4" data-video>Демо</a><a href="Cicabio.pdf" target="_blank" rel="noopener">PDF</a></div>
 </article>
 <article id="selum">
-<a class="frame film" href="media/selum.mp4" data-video aria-label="Смотреть ролик SÉLUM P1 со звуком">
+<a class="frame film" href="selum.mp4" data-video aria-label="Смотреть ролик SÉLUM P1 со звуком">
 <img src="media/selum.jpg" width="1280" height="720" alt="Световая сетка сканера на лице модели">
 <span class="icon"><svg><use href="#play"/></svg></span>
 </a>
 <div class="meta">AI-видео · Seedance <span>00:30</span></div>
 <h3>SÉLUM P1</h3>
 <p>Рекламный концепт для вымышленного сканера кожи. Сценарий, раскадровка, генерация и&nbsp;монтаж.</p>
-<div class="links"><a href="media/selum.mp4" data-video>Смотреть ролик</a></div>
+<div class="links"><a href="selum.mp4" data-video>Смотреть ролик</a></div>
 </article>
 <article id="rosacea">
 <a class="frame deck" href="media/keynote.mp4" data-video aria-label="Смотреть запись показа презентации в Keynote">
@@ -80,16 +103,16 @@
 <div class="links"><a href="media/keynote.mp4" data-video>Смотреть показ</a><a href="slides/Rosacea.key" download>Keynote</a><a href="slides/Rosacea.pptx" download>PowerPoint</a><a href="slides/Rosacea.pdf" target="_blank" rel="noopener">PDF</a></div>
 </article>
 <article id="reels">
-<a class="frame reel" href="media/rosacea.mp4" data-video data-tall aria-label="Смотреть вертикальный ролик о сосудах кожи">
-<img src="media/reel10.jpg" alt="" loading="lazy">
-<img src="media/reel2.jpg" alt="3D-модель капилляров дермы в вертикальном ролике" loading="lazy">
-<img src="media/reel21.jpg" alt="" loading="lazy">
+<a class="frame reel" href="rosacea.mp4" data-video data-tall aria-label="Смотреть вертикальный ролик о сосудах кожи">
+<i class="strip"><img src="media/reel10.jpg" alt="" loading="lazy"></i>
+<i class="strip"><img src="media/reel2.jpg" alt="3D-модель капилляров дермы в вертикальном ролике" loading="lazy"></i>
+<i class="strip"><img src="media/reel21.jpg" alt="" loading="lazy"></i>
 <span class="icon"><svg><use href="#play"/></svg></span>
 </a>
 <div class="meta">Reels · Blender и After Effects <span>00:28</span></div>
 <h3>Как исследуют сосуды кожи</h3>
 <p>Адаптация доклада для соцсетей. Анимация капилляров в&nbsp;3D переходит в&nbsp;разбор УЗИ.</p>
-<div class="links"><a href="media/rosacea.mp4" data-video data-tall>Смотреть ролик</a></div>
+<div class="links"><a href="rosacea.mp4" data-video data-tall>Смотреть ролик</a></div>
 </article>
 </div>
 <p class="credit">Медицинские презентации и Reels — самостоятельные концепты по материалам «Эстелаб».</p>
@@ -98,7 +121,7 @@
 <div class="heading"><h2>Опыт</h2><span class="index" aria-hidden="true"></span></div>
 <div class="examples">
 <article id="etagi">
-<a href="media/etagi.png" data-image class="frame" aria-label="Увеличить подборку слайдов для Этажей"><img src="media/etagi.png" loading="lazy" alt="Подборка слайдов годовой презентации «Этажей»"><span class="icon"><svg><use href="#cross"/></svg></span></a>
+<a href="etagi.png" data-image class="frame" aria-label="Увеличить подборку слайдов для Этажей"><img src="etagi.png" loading="lazy" alt="Подборка слайдов годовой презентации «Этажей»"><span class="icon"><svg><use href="#cross"/></svg></span></a>
 <h3>111 слайдов за 2,5 недели</h3><p>Подготовила презентации для «Этажей» и&nbsp;банков-партнёров.</p>
 </article>
 <article id="forum">
@@ -109,6 +132,10 @@
 <a href="media/data.jpg" data-image class="frame" aria-label="Рассмотреть слайд с инфографикой"><img src="media/data.jpg" loading="lazy" alt="Пример вёрстки слайда с диаграммами и портретом аудитории"><span class="icon"><svg><use href="#cross"/></svg></span></a>
 <h3>Аналитика на одном слайде</h3><p>Собрала объём рынка, доли игроков и&nbsp;портрет аудитории в&nbsp;одну инфографику.</p>
 </article>
+</div>
+<div class="education" id="education">
+<h3>Образование</h3>
+<p><strong>НИУ&nbsp;ВШЭ</strong><span>2018–2022</span><br>Факультет коммуникаций, медиа и&nbsp;дизайна</p>
 </div>
 </section>
 </main>
