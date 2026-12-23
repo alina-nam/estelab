@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кожа после RF-лифтинга · Дизайн презентации для Эстелаб</title>
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#f6f2fd">
+<meta name="description" content="Независимый проект Алины. Интерактивная презентация по исследованию Cicabio с трёхмерной моделью лица.">
+<link rel="stylesheet" href="style.css">
+<script defer src="three.js"></script><script defer src="mesh.js"></script><script defer src="hero.js"></script><script defer src="page.js"></script></head>
+<body>
+<div class="intro">
+<header class="wrap"><img class="brand" src="logo.png" alt="Эстелаб Исследования"><nav><a href="#about">О проекте</a><a href="#demo">Видео</a><a href="talk.html">Презентация</a></nav></header>
+<main class="wrap">
+<div class="copy">
+<p class="type">Интерактивная презентация</p>
+<h1>Кожа после<br><em>RF-лифтинга</em></h1>
+<p class="deck">Как менялась кожа в первые 15 минут и&nbsp;за&nbsp;две недели после процедуры? Три клинических случая из исследования Cicabio.</p>
+<div class="actions"><a href="talk.html" class="cta">Открыть презентацию</a><a class="play" href="#demo"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="none" stroke="currentColor"/><path d="M15 12 24 18 15 24Z" fill="currentColor"/></svg>Демо · 0:18</a></div>
+</div>
+<div class="art">
+<div class="stage">
+<div class="orb"></div>
+<canvas id="face" width="1040" height="1040" tabindex="0" role="slider" aria-label="Поворот модели лица" aria-valuemin="-32" aria-valuemax="32" aria-valuenow="-24"></canvas>
+<img id="fallback" hidden src="s4.webp" alt="Рельеф лица с сеткой">
+</div>
+<div class="modes" aria-label="Вид модели"><button aria-pressed="true">Рельеф</button><button aria-pressed="false">Сетка</button><button aria-pressed="false">Текстура</button></div>
+<div class="hint"><svg width="26" height="18" viewBox="0 0 26 18" fill="none" stroke="currentColor" aria-hidden="true"><ellipse cx="13" cy="9" rx="12" ry="5"/><path d="M13 0V18" stroke-dasharray="2 2"/></svg><span>Потяните, чтобы повернуть</span><output>−24°</output></div>
+</div>
+</main></div>
+<section id="about" class="wrap section">
+<div><p class="type">О проекте</p><h2>Пять снимков<br>в одном ракурсе</h2></div>
+<div class="narrative"><p>Для каждого из трёх случаев я совместила пять фотографий на одной 3D-модели. Во время доклада можно зафиксировать поворот и сменить снимок без скачка между кадрами.</p>
+<p>Глубина лица восстановлена приблизительно по фотографиям анфас. Для оценки состояния кожи в презентации есть исходные снимки и данные врачей.</p>
+<a class="line" href="talk.html#4">Перейти к сравнению снимков</a></div>
+</section>
+<section class="wrap show" id="demo"><h2>Как работает презентация</h2>
+<video aria-label="Демонстрация вращения и смены снимков" controls playsinline muted preload="none" poster="s1.webp" src="demo.mp4"></video>
+</section>
+<footer class="wrap"><p>Алина · Дизайн презентации, анимация и 3D</p><p>Независимый проект по материалам «Эстелаб Исследования»</p></footer>
+</body></html>
